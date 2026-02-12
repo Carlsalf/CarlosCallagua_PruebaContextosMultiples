@@ -1,0 +1,5 @@
+# Xcode user data
+xcuserdata/
+*.xcbkptlist
+*.xcuserstate
+.DS_Store
